@@ -67,7 +67,7 @@
             <p class="hero-institution"><a href="https://comp.anu.edu.au/">School of Computing</a>, Australian National University<br>
             Adjunct Professor, <a href="https://s3d.cmu.edu/">S3D</a>, Carnegie Mellon University<br>
             Senior Visiting Fellow, <a href="https://trustworthy.systems/">Trustworthy Systems</a>, UNSW Sydney</p>
-            <p class="hero-tagline">I design programming languages and verification techniques and tools that make software safe, secure, and verifiably trustworthy &mdash; across cyber security, trustworthy devices &amp; systems, quantum computing, and software engineering.</p>
+            <p class="hero-tagline">I work on programming languages and verification tools, with the aim of making software safer and more secure. My current work covers trustworthy embedded systems, Rust, quantum programs and software engineering.</p>
             <div class="hero-links">
               <a href="https://comp.anu.edu.au/people/alex-potanin/"><i class="fa fa-university"></i> ANU Profile</a>
               <a href="https://github.com/potanin"><i class="fa fa-github"></i> GitHub</a>
@@ -126,7 +126,7 @@
           </div>
           <div class="card theme-card lang-card">
             <h3><a href="http://wyvernlang.github.io/">The Wyvern Language</a> <span class="lang-badge">Programming Language</span></h3>
-            <p>A secure general-purpose programming language using object capabilities and effects, developed with <a href="http://www.cs.cmu.edu/~aldrich/">Jonathan Aldrich</a> at CMU. Influenced <a href="https://cuelang.org/">CUE</a> and <a href="https://www.scala-lang.org/">Scala</a> (see Impact).</p>
+            <p>A general-purpose programming language built around object capabilities and effects, developed with <a href="http://www.cs.cmu.edu/~aldrich/">Jonathan Aldrich</a>'s group at CMU.</p>
             <span class="card-tag"><a href="http://wyvernlang.github.io/" style="color: inherit; text-decoration: none;">wyvernlang.github.io</a></span>
           </div>
         </div>
@@ -270,7 +270,7 @@
         </div>
 
         <p style="text-align:center; margin-top: 32px;">
-          <a href="./publications.html" class="btn-outline">View all 100+ publications</a>
+          <a href="./publications.html" class="btn-outline">View all publications</a>
         </p>
       </div>
     </div>
@@ -278,16 +278,15 @@
     <!-- Biography -->
     <div class="section section-alt">
       <div class="container">
-        <h2 class="section-title">Biography &amp; Impact</h2>
+        <h2 class="section-title">Biography</h2>
         <div class="bio-text" style="max-width: none; text-align: justify;">
-          <p>Alex completed his PhD (submitted 2006, conferred 2007) on Generic Ownership, showing how type polymorphism can be used to provide ownership type support in any language. This approach has since been widely adopted by the <a href="https://www.rust-lang.org/">Rust Programming Language</a> as "lifetime parameters". He went on to demonstrate deep connections between ownership and immutability with the help of the Royal Society of New Zealand Marsden Fund (2008 - 2011), with a book chapter on <a href="https://rdcu.be/dp7M0">Immutability</a> outlining the core outcomes of this work.</p>
+          <p>I work on programming languages and verification tools, with the aim of making software safer and more secure. Since joining the Australian National University in 2022, most of my research has been on <i>trustworthy systems</i>. My group is developing <a href="https://fiducia-lang.github.io/">Fiducia</a>, a language for embedded systems built on the <a href="https://trustworthy.systems/">seL4</a> microkernel, which aims to provide information-flow and liveness guarantees. We also work on Rust: view types for partial borrows, formalised in Aeneas, and the verification of concurrent and lock-free data structures with Iris and Verus. In quantum computing, we embedded quantum program verification into Dafny (OOPSLA 2025), and our follow-on work on validating quantum state preparation received an ESOP 2026 Distinguished Paper Award.</p>
 
-          <p>After a full-year sabbatical at <a href="https://s3d.cmu.edu/">Carnegie Mellon University</a> working with Professor Jonathan Aldrich, Alex created the <a href="https://wyvernlang.github.io/">Wyvern Programming Language</a> - a novel general-purpose language designed from the ground up with security and usability as its primary goals. This produced numerous publications including work on <a href="https://newatlas.com/wyvern-multiple-programming-languages/33302/">type-specific languages</a> and <a href="https://popl20.sigplan.org/details/POPL-2020-Research-Papers/64/Decidable-Subtyping-for-Path-Dependent-Types">decidable typing for type members</a>.</p>
+          <p>My PhD at Victoria University of Wellington (2007) was on Generic Ownership, which showed how ordinary type parameters can carry ownership information. <a href="https://www.rust-lang.org/">Rust</a> later brought a related idea into mainstream programming as lifetime parameters. With the support of a Marsden Fast-Start grant from the Royal Society of New Zealand (2008&ndash;2013), I studied how ownership and immutability relate; a book chapter on <a href="https://rdcu.be/dp7M0">Immutability</a> summarises the results. During a sabbatical at <a href="https://s3d.cmu.edu/">Carnegie Mellon University</a> in 2013, I co-created the <a href="https://wyvernlang.github.io/">Wyvern</a> language with Jonathan Aldrich. Wyvern is built around object capabilities and a module system that controls authority. With my PhD student Julian Mackay, Jonathan Aldrich and Lindsay Groves, I also worked on path-dependent types, which Scala has long had and Wyvern shares: our contribution was two variants of Wyvern in which typing is decidable, with machine-checked proofs (<a href="https://popl20.sigplan.org/details/POPL-2020-Research-Papers/64/Decidable-Subtyping-for-Path-Dependent-Types">POPL 2020</a>).</p>
 
-          <p>Since joining the Australian National University in 2022, Alex's research has centred on trustworthy systems and quantum program verification: the <a href="https://fiducia-lang.github.io/">Fiducia</a> language for verified embedded systems building on the <a href="https://trustworthy.systems/">seL4</a> microkernel, and the first embedding of quantum program verification into Dafny (OOPSLA 2025), with follow-on work on quantum state preparation recognised by an ESOP 2026 Distinguished Paper Award. He is a Permanent Member of IFIP Working Group 2.4, an Adjunct Professor in <a href="https://s3d.cmu.edu/">S3D</a> at Carnegie Mellon University, a Senior Visiting Fellow with the Trustworthy Systems group at UNSW Sydney, and leads the School of Computing's GenAI teaching deployment under the ANU&ndash;Anthropic partnership.</p>
+          <p>Some of this work has been taken up by others. The <a href="https://doi.org/10.1145/3618003">paper</a> behind <a href="https://docs.scala-lang.org/scala3/reference/experimental/cc.html">capture checking</a> in Scala 3 cites our Wyvern papers on capabilities and effects, including <a href="./files/CraigPotaninGrovesAldrichICFEM2018.pdf"><i>Capabilities: Effects for Free</i></a> (ICFEM 2018). In 2023&ndash;2024, I took part in the design discussions for the module system of the <a href="https://cuelang.org/">CUE</a> configuration language, which drew on Wyvern's modules. Mozilla's Talos performance team <a href="https://aosabook.org/en/posa/talos.html">built on</a> the study of noise in Firefox performance tests that I carried out with my master's student Jan Larres.</p>
 
-          <p>Alex's ownership type system research directly influenced how the <a href="https://www.rust-lang.org/">Rust</a> programming language implements its ownership and lifetime system - one of Rust's defining features for memory safety. The well-known "The Performance of Open Source Applications" book <a href="https://aosabook.org/en/posa/talos.html">cites his research</a> that revolutionised performance evaluations in Talos and similar systems.</p>
-          <p>The <a href="https://cuelang.org/">CUE</a> configuration language, used widely within Alibaba's cloud, based its module system on <a href="http://wyvernlang.github.io/">Wyvern</a>'s design. <a href="https://www.scala-lang.org/">Scala</a> drew on our Wyvern research for its path-dependent types and type member mechanisms, and more recently adopted the capabilities-and-effects combination that Wyvern pioneered &mdash; see Scala's <a href="https://docs.scala-lang.org/scala3/reference/experimental/cc.html">capture calculus</a>, whose ideas originate in our paper <a href="./files/CraigPotaninGrovesAldrichICFEM2018.pdf"><i>Capabilities: Effects for Free</i></a> (ICFEM 2018).</p>
+          <p>I lead a research group of half a dozen research students and postdocs. I am a Permanent Member of IFIP Working Group 2.4, I serve as Treasurer of the ACM SIGPLAN Executive Committee, and I chaired the SPLASH Steering Committee from 2024 to 2026. At the School of Computing, I lead the GenAI teaching deployment under the ANU&ndash;Anthropic partnership.</p>
         </div>
       </div>
     </div>
