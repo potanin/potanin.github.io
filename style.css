@@ -590,18 +590,21 @@ ol.styled-list.numbered {
   border-bottom: 2px solid var(--accent);
 }
 
-.pub-section ol {
+.pub-section ol,
+.pub-section ul {
   padding-left: 24px;
 }
 
-.pub-section ol li {
+.pub-section ol li,
+.pub-section ul li {
   padding: 10px 0;
   border-bottom: 1px solid var(--border);
   line-height: 1.6;
   font-size: 0.93rem;
 }
 
-.pub-section ol li:last-child {
+.pub-section ol li:last-child,
+.pub-section ul li:last-child {
   border-bottom: none;
 }
 
